@@ -8,8 +8,8 @@
 # Inherit from sm6150-common
 $(call inherit-product, device/xiaomi/sm6150-common/sm6150.mk)
 
-# Inherit from Dolby
-$(call inherit-product-if-exists, vendor/oneplus/dolby/oplusdolby.mk)
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
 
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/xiaomi/violet/violet-vendor.mk)
@@ -34,9 +34,6 @@ PRODUCT_COPY_FILES += \
 
 # Dolby
 TARGET_USES_DOLBY := true
-
-PRODUCT_PACKAGES += \
-    DSPVolumeSynchronizer
 
 # Display
 PRODUCT_COPY_FILES += \
